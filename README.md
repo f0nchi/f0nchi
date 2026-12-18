@@ -1,15 +1,3 @@
-## Fonchi Fontecoba
-
-**@f0nchi**
-
-Estrategia, publicidad y comunicación. Fundador de Ideas Aumentadas. Autor del estándar abierto `.contexto/`
-
-📍 Buenos Aires, Argentina<br>
-🌐 [fonchi.com.ar](https://www.fonchi.com.ar/)<br>
-🔗 [LinkedIn](https://www.linkedin.com/in/fonchi/)
-
----
-
 Tengo la teoría de que GitHub va a ser la próxima red social laboral.
 
 Llevo buena parte de mi vida profesional trabajando en publicidad, marketing, comunicación y estrategia. En agencias, en empresas, como consultor y también en educación.
